@@ -1,0 +1,16 @@
+DEBUG - 2025-08-22 13:30:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:30:29 --> Login attempt for email: ngoedominic@gmail.com
+DEBUG - 2025-08-22 13:30:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:30:30 --> Successful login for user: ngoedominic@gmail.com
+DEBUG - 2025-08-22 13:30:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:30:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:31:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:31:09 --> Successful logout for user ID: 13
+DEBUG - 2025-08-22 13:31:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:34:04 --> Login attempt for email: isaacngoe@gmail.com
+DEBUG - 2025-08-22 13:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:34:04 --> Successful login for user: isaacngoe@gmail.com
+DEBUG - 2025-08-22 13:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:34:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-22 13:34:10 --> Successful logout for user ID: 12
+DEBUG - 2025-08-22 13:34:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

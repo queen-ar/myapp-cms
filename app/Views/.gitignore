@@ -1,0 +1,27 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PHP / Composer / Node
+vendor/
+node_modules/
+composer.lock
+npm-debug.log
+yarn-error.log
+
+# CodeIgniter / Writable
+writable/
+logs/
+*.log
+uploads/
+
+# Environment
+.env
+env
+
+# Misc
+*.zip
+*.tar
+*.db
